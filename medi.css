@@ -1,0 +1,219 @@
+nav{
+    background-color: rgb(255, 253, 251);
+    
+   width: 100%;
+   height: 50px; 
+   
+}
+a{
+    padding: 30px;
+    text-decoration: none;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.a{
+    position: absolute;
+    top: 20px;
+    padding-left: 200px;
+    
+    
+    
+}
+.name{
+    padding-left: 20px;
+    font-size: 40px;
+}
+.container{
+    background-color: rgb(176, 184, 192);
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.info{
+    color: black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 50px;
+    margin-top: 100px;
+}
+.read{
+    background-color: blue;
+    color: white;
+    font-weight: 5px;
+    width: 150px;
+    height: 30px;
+    border-radius: 30px;
+}
+.container2{
+    display: flex;
+   margin-left: 100px;
+    margin-top: 100px;
+    
+
+}
+.operator{
+    padding-left: 70px;
+}
+.about{
+    margin-left: 100px;
+    font-size: 30px;
+
+}
+.best{
+    font-size: 30px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.icons{
+    
+    width: 600px;
+    height: 150px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.bed{
+    background-color: black;
+    width: 100px;
+    border-radius: 50%;
+    background-image: url(/bed.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.lab{
+    background-color: black;
+    width: 100px;
+    border-radius: 50%;
+    background-image: url(/lab.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.services{
+    border-radius: 50%;
+    background-color: black;
+    width: 100px;
+    background-image: url(/services.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.ambulance{
+    background-color: black;
+    width: 100px;
+    background-image: url(/ambulance.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.icons :hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.text{
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 20px;
+}
+.hospital{
+    background-color: aqua;
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.hospital :hover{
+    transform: scale(1.1);
+}
+.treatement{
+    margin-top: 30px;
+    width: 300px;
+    height: 350px;
+    background-color: aliceblue;
+    border-radius:30px ;
+}
+.emergency{
+     margin-top: 30px;
+    width: 300px;
+   height: 350px;
+    background-color: aliceblue;
+    border-radius:30px ;
+}
+.staff{
+     margin-top: 30px;
+    width: 300px;
+   height: 350px;
+    background-color: aliceblue;
+    border-radius:30px ;
+}
+.qualification{
+     margin-top: 30px;
+    width: 300px;
+    height: 350px;
+    background-color: aliceblue;
+    border-radius:30px ;
+}
+.profile{
+    background-color: black;
+    width: 100%;
+    height: 400px;
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.developer{
+    padding-top: 30px;
+    background-color: black;
+    width: 300px;
+    height: 300px;
+    border-radius:30px ;
+   margin-top: 30px;
+    background-image: url(/rashid.jpeg);
+     background-repeat: no-repeat;
+    background-size: cover;
+   
+}
+.khan{
+ background-color: rgb(231, 224, 224);
+    width: 500px;
+    height: 350px;
+    margin-top: 30px;
+    border-radius: 30px;
+    padding-left: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    
+}
+.intro{
+    text-align: center;
+}
+footer{
+    background-color: rgb(81, 77, 85);
+    width: 100%;
+    height: 50px;
+    
+    
+}
+.footer{
+    margin-top: 5px;
+    margin-left: 400px;
+    text-align: center;
+    
+    
+    
+}
+.front{
+    font-size: 30px;
+}
+a:hover{
+   color: black;
+} 
+.developer:hover{
+    transform: scale(1.1);
+    
+
+}
+
+
+
+
+
+
+
+
